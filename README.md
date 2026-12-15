@@ -1,4 +1,13 @@
-<p align="center"><a href="README.ru.md">RU</a></p>
+# morrowind-diablo-1
+## Morrowind - Diablo 1 Remake
+
+[![You Asked for First Person Weapons in Diablo 1 - I Delivered.](https://img.youtube.com/vi/PfMVyIBXApQ/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?UGZNVnlJQlhBcFE)
+
+[![Brutal Morrowind](https://img.youtube.com/vi/cXGm09FVgE8/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?Y1hHbTA5RlZnRTg)
+
+[![I Made Diablo First Person, then Added Multiplayer! (and Lots More!)](https://img.youtube.com/vi/whl1hsFCdIQ/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?d2hsMWhzRkNkSVE)
+
+[![Diablo 1 - All Cinematics](https://img.youtube.com/vi/0aMkkf8-i-U/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?MGFNa2tmOC1pLVU)
 
 # Brutal Morrowind
 
