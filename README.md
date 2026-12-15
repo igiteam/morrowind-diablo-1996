@@ -1,4 +1,4 @@
-# morrowind-diablo-1
+# morrowind-diablo-1997
 ## Morrowind - Diablo 1 Remake
 
 [![You Asked for First Person Weapons in Diablo 1 - I Delivered.](https://img.youtube.com/vi/PfMVyIBXApQ/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?UGZNVnlJQlhBcFE)
