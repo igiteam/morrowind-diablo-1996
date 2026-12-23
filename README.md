@@ -1,5 +1,5 @@
-# morrowind-diablo-1997
-## Morrowind - Diablo 1997 Remake
+# morrowind-diablo-1996
+## Morrowind - Diablo 1996 Remake
 
 [![You Asked for First Person Weapons in Diablo 1 - I Delivered.](https://img.youtube.com/vi/PfMVyIBXApQ/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?UGZNVnlJQlhBcFE)
 
